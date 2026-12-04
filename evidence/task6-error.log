@@ -1,0 +1,21 @@
+[2026-12-04 06:16:28 +0000] [27612] [INFO] Starting gunicorn 22.0.0
+[2026-12-04 06:16:28 +0000] [27612] [INFO] Listening at: http://127.0.0.1:8000 (27612)
+[2026-12-04 06:16:28 +0000] [27612] [INFO] Using worker: sync
+[2026-12-04 06:16:28 +0000] [27626] [INFO] Booting worker with pid: 27626
+[2026-12-04 06:16:28 +0000] [27627] [INFO] Booting worker with pid: 27627
+[2026-12-04 06:16:28 +0000] [27628] [INFO] Booting worker with pid: 27628
+[2026-12-04 06:18:59 +0000] [27612] [INFO] Handling signal: hup
+[2026-12-04 06:18:59 +0000] [27612] [INFO] Hang up: Master
+[2026-12-04 06:18:59 +0000] [32782] [INFO] Booting worker with pid: 32782
+[2026-12-04 06:18:59 +0000] [32783] [INFO] Booting worker with pid: 32783
+[2026-12-04 06:18:59 +0000] [27626] [INFO] Worker exiting (pid: 27626)
+[2026-12-04 06:18:59 +0000] [27627] [INFO] Worker exiting (pid: 27627)
+[2026-12-04 06:18:59 +0000] [32784] [INFO] Booting worker with pid: 32784
+[2026-12-04 06:18:59 +0000] [27628] [INFO] Worker exiting (pid: 27628)
+[2026-12-04 06:19:00 +0000] [27612] [ERROR] Worker (pid:27626) was sent SIGTERM!
+[2026-12-04 06:19:00 +0000] [27612] [ERROR] Worker (pid:27628) was sent SIGTERM!
+[2026-12-04 06:19:04 +0000] [27612] [INFO] Handling signal: term
+[2026-12-04 06:19:04 +0000] [32782] [INFO] Worker exiting (pid: 32782)
+[2026-12-04 06:19:04 +0000] [32784] [INFO] Worker exiting (pid: 32784)
+[2026-12-04 06:19:04 +0000] [32783] [INFO] Worker exiting (pid: 32783)
+[2026-12-04 06:19:04 +0000] [27612] [INFO] Shutting down: Master
