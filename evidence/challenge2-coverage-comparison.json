@@ -1,0 +1,8 @@
+{
+  "baseline_tests": 11,
+  "challenge_tests": 18,
+  "baseline_total_coverage": 87.11656441717791,
+  "challenge_total_coverage": 93.52941176470588,
+  "baseline_cli_coverage": 47.36842105263158,
+  "challenge_cli_coverage": 100.0
+}

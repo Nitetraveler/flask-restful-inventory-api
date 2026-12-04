@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.2.2, pluggy-1.7.0 -- /home/ubuntu/inventory-api/.venv/bin/python3.12.real
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/inventory-api
+configfile: pytest.ini
+plugins: cov-5.0.0
+collecting ... collected 1 item
+
+tests/test_cli.py::test_cli_init_and_idempotent_seed PASSED              [100%]
+
+============================== 1 passed in 0.05s ===============================
