@@ -1,0 +1,123 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 773B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 202B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 28.14kB done
+#5 DONE 0.1s
+
+#4 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.0s done
+#4 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.1s done
+#4 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 5.24MB / 12.12MB 0.2s
+#4 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.3s done
+#4 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 5.24MB / 29.84MB 0.2s
+#4 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.5s
+#4 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.5s done
+#4 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#4 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.2s done
+#4 DONE 1.9s
+
+#4 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#4 DONE 2.0s
+
+#4 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#4 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.6s done
+#4 DONE 2.6s
+
+#4 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#4 DONE 2.6s
+
+#6 [2/7] WORKDIR /app
+#6 DONE 0.3s
+
+#7 [3/7] RUN useradd --create-home --uid 1000 --shell /usr/sbin/nologin appuser
+#7 DONE 0.4s
+
+#8 [4/7] COPY requirements.txt .
+#8 DONE 0.1s
+
+#9 [5/7] RUN pip install -r requirements.txt
+#9 2.057 Collecting Flask==3.0.3 (from -r requirements.txt (line 1))
+#9 2.081   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+#9 2.107 Collecting Werkzeug==3.0.3 (from -r requirements.txt (line 2))
+#9 2.112   Downloading werkzeug-3.0.3-py3-none-any.whl.metadata (3.7 kB)
+#9 2.129 Collecting Jinja2==3.1.4 (from -r requirements.txt (line 3))
+#9 2.132   Downloading jinja2-3.1.4-py3-none-any.whl.metadata (2.6 kB)
+#9 2.146 Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 4))
+#9 2.149   Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+#9 2.558 Collecting SQLAlchemy==2.0.31 (from -r requirements.txt (line 5))
+#9 2.561   Downloading SQLAlchemy-2.0.31-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.6 kB)
+#9 2.591 Collecting gunicorn==22.0.0 (from -r requirements.txt (line 6))
+#9 2.596   Downloading gunicorn-22.0.0-py3-none-any.whl.metadata (4.4 kB)
+#9 2.617 Collecting itsdangerous>=2.1.2 (from Flask==3.0.3->-r requirements.txt (line 1))
+#9 2.621   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#9 2.639 Collecting click>=8.1.3 (from Flask==3.0.3->-r requirements.txt (line 1))
+#9 2.643   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 2.652 Collecting blinker>=1.6.2 (from Flask==3.0.3->-r requirements.txt (line 1))
+#9 2.656   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#9 2.718 Collecting MarkupSafe>=2.1.1 (from Werkzeug==3.0.3->-r requirements.txt (line 2))
+#9 2.721   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 2.763 Collecting typing-extensions>=4.6.0 (from SQLAlchemy==2.0.31->-r requirements.txt (line 5))
+#9 2.766   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 2.939 Collecting greenlet!=0.4.17 (from SQLAlchemy==2.0.31->-r requirements.txt (line 5))
+#9 2.943   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#9 2.961 Collecting packaging (from gunicorn==22.0.0->-r requirements.txt (line 6))
+#9 2.964   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#9 2.974 Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+#9 2.980 Downloading werkzeug-3.0.3-py3-none-any.whl (227 kB)
+#9 2.984 Downloading jinja2-3.1.4-py3-none-any.whl (133 kB)
+#9 2.988 Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+#9 2.993 Downloading SQLAlchemy-2.0.31-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+#9 3.006    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 336.6 MB/s eta 0:00:00
+#9 3.010 Downloading gunicorn-22.0.0-py3-none-any.whl (84 kB)
+#9 3.013 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#9 3.017 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 3.021 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+#9 3.026    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 406.7 MB/s eta 0:00:00
+#9 3.030 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#9 3.033 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 3.037 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 3.040 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#9 3.096 Installing collected packages: typing-extensions, packaging, MarkupSafe, itsdangerous, greenlet, click, blinker, Werkzeug, SQLAlchemy, Jinja2, gunicorn, Flask, Flask-SQLAlchemy
+#9 5.594 Successfully installed Flask-3.0.3 Flask-SQLAlchemy-3.1.1 Jinja2-3.1.4 MarkupSafe-3.0.4 SQLAlchemy-2.0.31 Werkzeug-3.0.3 blinker-1.9.0 click-8.5.1 greenlet-3.5.6 gunicorn-22.0.0 itsdangerous-2.2.0 packaging-26.4 typing-extensions-4.16.0
+#9 5.595 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 5.670 
+#9 5.670 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#9 5.670 [notice] To update, run: pip install --upgrade pip
+#9 DONE 5.9s
+
+#10 [6/7] COPY . .
+#10 DONE 0.1s
+
+#11 [7/7] RUN mkdir -p /app/instance && chown -R appuser:appuser /app/instance
+#11 DONE 0.5s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 3.4s done
+#12 exporting manifest sha256:4d293c4157faffb63f5ee7314d8b6ae98cb097e5c687c356a6969bf1de9c86ec 0.0s done
+#12 exporting config sha256:a289131a3abcd319ad1584263e7428697165cfbe4008e02faa29e63ca919facf 0.0s done
+#12 exporting attestation manifest sha256:28ac7c44117638b0e78cd627185b9ee70a85f102766c824ff42a7f2dbd067009 0.0s done
+#12 exporting manifest list sha256:923fa941b7a630213e85c114218bc47a2391cc2756eccd37c10e55f54e84f5a4 0.0s done
+#12 naming to docker.io/library/inventory-api:1.0.0
+#12 naming to docker.io/library/inventory-api:1.0.0 done
+#12 unpacking to docker.io/library/inventory-api:1.0.0
+#12 unpacking to docker.io/library/inventory-api:1.0.0 2.4s done
+#12 DONE 6.0s

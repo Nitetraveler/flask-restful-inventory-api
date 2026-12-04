@@ -1,0 +1,2 @@
+IMAGE                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+inventory-api:1.0.0   923fa941b7a6        221MB         52.6MB        

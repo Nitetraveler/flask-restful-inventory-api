@@ -1,0 +1,17 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+instance/
+logs/
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+*.pid
+requirements-dev.txt
+pytest.ini
+evidence/
+portfolio/
+.env
+.env.*

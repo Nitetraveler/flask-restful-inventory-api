@@ -1,0 +1,14 @@
+uid=1000(appuser) gid=1000(appuser) groups=1000(appuser)
+.dockerignore
+.gitignore
+Dockerfile
+app
+config.py
+docker-entrypoint.sh
+gunicorn.conf.py
+instance
+requirements.txt
+wsgi.py
+PASS: Non-root UID 1000
+PASS: Build context exclusions
+PASS: Writable instance directory
