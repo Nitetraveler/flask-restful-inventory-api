@@ -9,3 +9,5 @@ htmlcov/
 *.pid
 .env
 .env.*
+
+.portfolio-venv/

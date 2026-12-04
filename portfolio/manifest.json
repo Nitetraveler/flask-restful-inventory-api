@@ -1,0 +1,272 @@
+[
+  {
+    "number": 1,
+    "title": "End-to-end system architecture",
+    "path": "portfolio/architecture/01-system-architecture.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 2,
+    "title": "Flask application factory",
+    "path": "portfolio/architecture/02-application-factory.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 3,
+    "title": "REST API request lifecycle",
+    "path": "portfolio/architecture/03-rest-crud-workflow.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 4,
+    "title": "Database persistence architecture",
+    "path": "portfolio/architecture/04-database-architecture.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 5,
+    "title": "API pagination workflow",
+    "path": "portfolio/architecture/05-pagination-workflow.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 6,
+    "title": "Jinja2 stock reporting",
+    "path": "portfolio/architecture/06-jinja-report.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 7,
+    "title": "Multi-stage container build",
+    "path": "portfolio/architecture/07-multistage-build.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 8,
+    "title": "Engineering release workflow",
+    "path": "portfolio/architecture/08-release-workflow.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Application source and verified final acceptance",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 9,
+    "title": "Automated test suite growth",
+    "path": "portfolio/testing/09-test-suite-growth.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "challenge2-coverage-comparison.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 10,
+    "title": "Application coverage improvement",
+    "path": "portfolio/testing/10-overall-coverage.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "challenge2-coverage-comparison.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 11,
+    "title": "CLI command coverage",
+    "path": "portfolio/testing/11-cli-coverage.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "challenge2-coverage-comparison.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 12,
+    "title": "Final coverage by module",
+    "path": "portfolio/testing/12-module-coverage.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-coverage.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 13,
+    "title": "Covered and uncovered statements",
+    "path": "portfolio/testing/13-statement-coverage.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-coverage.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 14,
+    "title": "Remaining uncovered statements",
+    "path": "portfolio/testing/14-uncovered-statements.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-coverage.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 15,
+    "title": "Final automated test acceptance",
+    "path": "portfolio/testing/15-test-pass-rate.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-acceptance-summary.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 16,
+    "title": "Software quality scorecard",
+    "path": "portfolio/testing/16-quality-scorecard.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-tests.txt; task5-regression.txt; final-coverage.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 17,
+    "title": "Inventory units by category",
+    "path": "portfolio/analytics/17-units-by-category.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-inventory-metrics.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 18,
+    "title": "Inventory records by category",
+    "path": "portfolio/analytics/18-records-by-category.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-inventory-metrics.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 19,
+    "title": "Stock quantity by inventory item",
+    "path": "portfolio/analytics/19-stock-by-item.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-inventory.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 20,
+    "title": "Low-stock versus normal inventory",
+    "path": "portfolio/analytics/20-stock-availability.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-inventory-metrics.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 21,
+    "title": "Database record comparison",
+    "path": "portfolio/analytics/21-database-persistence.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "task5-database-before.sha256; final-inventory.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 22,
+    "title": "Inventory and persistence scorecard",
+    "path": "portfolio/analytics/22-inventory-scorecard.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-inventory-metrics.json; final-page-1.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 23,
+    "title": "Container runtime security controls",
+    "path": "portfolio/security/23-runtime-hardening.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "challenge3-runtime-security.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 24,
+    "title": "Baseline versus hardened image size",
+    "path": "portfolio/security/24-image-size-comparison.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "challenge3-image-sizes.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 25,
+    "title": "Container filesystem boundaries",
+    "path": "portfolio/security/25-filesystem-boundaries.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "challenge3-filesystem-tests.txt",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 26,
+    "title": "Operational troubleshooting drills",
+    "path": "portfolio/security/26-troubleshooting-drills.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Task 8 troubleshooting evidence",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 27,
+    "title": "Gunicorn production operations",
+    "path": "portfolio/security/27-gunicorn-operations.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Task 6 Gunicorn execution evidence",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 28,
+    "title": "Project achievement dashboard",
+    "path": "portfolio/summary/28-project-achievements.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-acceptance-summary.json",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 29,
+    "title": "Baseline to hardened release",
+    "path": "portfolio/summary/29-baseline-vs-final.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "Coverage comparison and image size evidence",
+    "author": "Tariq Hussain"
+  },
+  {
+    "number": 30,
+    "title": "Technical completion certificate",
+    "path": "portfolio/summary/30-final-completion.png",
+    "width": 3360,
+    "height": 1920,
+    "source": "final-acceptance-summary.json",
+    "author": "Tariq Hussain"
+  }
+]

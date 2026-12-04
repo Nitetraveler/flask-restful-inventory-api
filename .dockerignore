@@ -15,3 +15,5 @@ evidence/
 portfolio/
 .env
 .env.*
+
+.portfolio-venv/
