@@ -1,0 +1,21 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "category": "network",
+      "created_at": "2026-12-04T06:12:20.982638",
+      "id": 3,
+      "location": "Server Room",
+      "name": "Cisco 2960 Switch",
+      "quantity": 2
+    },
+    {
+      "category": "network",
+      "created_at": "2026-12-04T06:12:20.983227",
+      "id": 4,
+      "location": "Store B",
+      "name": "Cat6 Cable 2m",
+      "quantity": 140
+    }
+  ]
+}

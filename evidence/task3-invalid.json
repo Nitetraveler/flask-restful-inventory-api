@@ -1,0 +1,1 @@
+{"details":{"name":"must be a non-empty string of at most 80 characters","quantity":"must be an integer >= 0","unknown_fields":["colour"]},"error":"Validation failed","status":422}

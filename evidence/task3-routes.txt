@@ -1,0 +1,10 @@
+Endpoint         Methods  Rule                    
+---------------  -------  ------------------------
+api.create_item  POST     /api/items              
+api.delete_item  DELETE   /api/items/<int:item_id>
+api.get_item     GET      /api/items/<int:item_id>
+api.health       GET      /api/health             
+api.list_items   GET      /api/items              
+api.update_item  PUT      /api/items/<int:item_id>
+static           GET      /static/<path:filename> 
+views.report     GET      /report                 
