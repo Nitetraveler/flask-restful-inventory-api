@@ -1,0 +1,5 @@
+title ok: True
+low rows: 3
+footer ok: True
+PASS: Empty inventory report
+PASS: All report checks
