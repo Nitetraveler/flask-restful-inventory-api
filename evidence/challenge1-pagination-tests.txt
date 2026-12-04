@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.2.2, pluggy-1.7.0 -- /home/ubuntu/inventory-api/.venv/bin/python3.12.real
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/inventory-api
+configfile: pytest.ini
+plugins: cov-5.0.0
+collecting ... collected 6 items
+
+tests/test_pagination.py::test_pagination_first_page PASSED              [ 16%]
+tests/test_pagination.py::test_pagination_second_page PASSED             [ 33%]
+tests/test_pagination.py::test_pagination_defaults PASSED                [ 50%]
+tests/test_pagination.py::test_pagination_out_of_range PASSED            [ 66%]
+tests/test_pagination.py::test_pagination_invalid_parameters PASSED      [ 83%]
+tests/test_pagination.py::test_pagination_category_filter PASSED         [100%]
+
+============================== 6 passed in 0.16s ===============================

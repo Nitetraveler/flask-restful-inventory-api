@@ -7,7 +7,14 @@ def test_health(client):
 def test_list_empty(client):
     resp = client.get("/api/items")
     assert resp.status_code == 200
-    assert resp.get_json() == {"count": 0, "items": []}
+    assert resp.get_json() == {
+        "count": 0,
+        "items": [],
+        "page": 1,
+        "per_page": 20,
+        "pages": 0,
+        "total": 0,
+    }
 
 
 def test_create_item_returns_201_and_location(client):

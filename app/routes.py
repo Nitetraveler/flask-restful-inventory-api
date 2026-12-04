@@ -69,17 +69,36 @@ def health():
 
 @api_bp.get("/items")
 def list_items():
-    stmt = db.select(Item).order_by(Item.id)
-    category = request.args.get("category")
+    try:
+        page = int(request.args.get("page", "1"))
+        per_page = int(request.args.get("per_page", "20"))
+    except ValueError:
+        abort(400, description="Pagination parameters must be integers")
 
+    if page < 1 or per_page < 1 or per_page > 100:
+        abort(400, description="Invalid pagination range")
+
+    stmt = db.select(Item).order_by(Item.id)
+
+    category = request.args.get("category")
     if category:
         stmt = stmt.where(Item.category == category)
 
-    items = db.session.execute(stmt).scalars().all()
+    result = db.paginate(
+        stmt,
+        page=page,
+        per_page=per_page,
+        max_per_page=100,
+        error_out=True,
+    )
 
     return jsonify(
-        count=len(items),
-        items=[item.to_dict() for item in items]
+        count=len(result.items),
+        items=[item.to_dict() for item in result.items],
+        page=result.page,
+        per_page=result.per_page,
+        pages=result.pages,
+        total=result.total,
     )
 
 
