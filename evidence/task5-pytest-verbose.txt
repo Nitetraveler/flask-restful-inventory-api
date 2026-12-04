@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.2.2, pluggy-1.7.0 -- /home/ubuntu/inventory-api/.venv/bin/python3.12.real
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/inventory-api
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-5.0.0
+collecting ... collected 11 items
+
+tests/test_api.py::test_health PASSED                                    [  9%]
+tests/test_api.py::test_list_empty PASSED                                [ 18%]
+tests/test_api.py::test_create_item_returns_201_and_location PASSED      [ 27%]
+tests/test_api.py::test_create_validation_errors PASSED                  [ 36%]
+tests/test_api.py::test_create_rejects_non_json PASSED                   [ 45%]
+tests/test_api.py::test_duplicate_name_conflict PASSED                   [ 54%]
+tests/test_api.py::test_get_missing_item_404 PASSED                      [ 63%]
+tests/test_api.py::test_filter_by_category PASSED                        [ 72%]
+tests/test_api.py::test_report_escapes_html PASSED                       [ 81%]
+tests/test_api.py::test_update_item PASSED                               [ 90%]
+tests/test_api.py::test_delete_item PASSED                               [100%]
+
+============================== 11 passed in 0.22s ==============================
