@@ -1,0 +1,5 @@
+Endpoint      Methods  Rule                   
+------------  -------  -----------------------
+api.health    GET      /api/health            
+static        GET      /static/<path:filename>
+views.report  GET      /report                

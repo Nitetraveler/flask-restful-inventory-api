@@ -1,0 +1,7 @@
+id  name               category     quantity  location   
+--  -----------------  -----------  --------  -----------
+1   ThinkPad T14       laptops      12        Store A    
+2   Dell 24in Monitor  displays     3         Store A    
+3   Cisco 2960 Switch  network      2         Server Room
+4   Cat6 Cable 2m      network      140       Store B    
+5   USB-C Dock         accessories  0         Store B    

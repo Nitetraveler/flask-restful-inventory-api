@@ -1,0 +1,6 @@
+<Item 5 'USB-C Dock' qty=0>
+<Item 3 'Cisco 2960 Switch' qty=2>
+<Item 2 'Dell 24in Monitor' qty=3>
+PASS: ORM query
+PASS: Low-stock filtering
+PASS: Quantity ordering
