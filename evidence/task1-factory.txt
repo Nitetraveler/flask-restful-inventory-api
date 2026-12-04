@@ -1,0 +1,4 @@
+Registered routes: ['/api/health', '/static/<path:filename>']
+PASS: Application factory
+PASS: Health endpoint
+PASS: Application version

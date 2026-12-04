@@ -1,0 +1,1 @@
+PASS: Missing route returns HTTP 404
