@@ -1,0 +1,11 @@
+Challenge 3: hardened multi-stage Docker deployment
+Challenge 2: CLI testing and full command coverage
+Challenge 1: REST API pagination and validation
+Task 8: troubleshooting drills and baseline release validation
+Task 6: Gunicorn production validation and graceful reload
+Task 7: Dockerfile, entrypoint, healthcheck
+Task 5: pytest suite with fixtures and coverage
+Task 4: Jinja2 stock report
+Task 3: CRUD REST API with validation and error handling
+Task 2: Item model, SQLite persistence, CLI commands, JSON errors
+Task 1: project scaffold, app factory, health endpoint

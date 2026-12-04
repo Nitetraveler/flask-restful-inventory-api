@@ -1,0 +1,32 @@
+{
+  "records": 6,
+  "total_units": 163,
+  "low_stock_records": 3,
+  "categories": [
+    {
+      "category": "accessories",
+      "records": 1,
+      "units": 0
+    },
+    {
+      "category": "boards",
+      "records": 1,
+      "units": 6
+    },
+    {
+      "category": "displays",
+      "records": 1,
+      "units": 3
+    },
+    {
+      "category": "laptops",
+      "records": 1,
+      "units": 12
+    },
+    {
+      "category": "network",
+      "records": 2,
+      "units": 142
+    }
+  ]
+}
