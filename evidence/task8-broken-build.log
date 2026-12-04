@@ -1,0 +1,48 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.broken.NjdprS
+#1 transferring dockerfile: 788B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 202B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 997B done
+#5 DONE 0.0s
+
+#6 [2/7] WORKDIR /app
+#6 CACHED
+
+#7 [4/7] COPY requirements.txt .
+#7 CACHED
+
+#8 [6/7] COPY . .
+#8 CACHED
+
+#9 [3/7] RUN useradd --create-home --uid 1000 --shell /usr/sbin/nologin appuser
+#9 CACHED
+
+#10 [5/7] RUN pip install -r requirements.txt
+#10 CACHED
+
+#11 [7/7] RUN mkdir -p /app/instance && chown -R appuser:appuser /app/instance
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers 0.0s done
+#12 exporting manifest sha256:fb43d1213d460531428968a3df828f03d73a497a81524ea651f564fa633d721e 0.0s done
+#12 exporting config sha256:098ac1d1a3cb226224f9cd67e737bc87318220b7669363408476eb5066c27033 0.0s done
+#12 exporting attestation manifest sha256:edb3bc7a4b20d9bcaeebd85d13e3b0e316a061c53563338e7a0e1e68f806c43a 0.0s done
+#12 exporting manifest list sha256:f205ec61e777a7c611b16d0304f06aebe6b66f15e759b3f7fd4313e24842b9eb 0.0s done
+#12 naming to docker.io/library/inventory-api:broken done
+#12 unpacking to docker.io/library/inventory-api:broken 0.0s done
+#12 DONE 0.3s

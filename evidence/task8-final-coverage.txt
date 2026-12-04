@@ -1,0 +1,15 @@
+...........                                                              [100%]
+
+---------- coverage: platform linux, python 3.12.3-final-0 -----------
+Name                Stmts   Miss  Cover   Missing
+-------------------------------------------------
+app/__init__.py        23      0   100%
+app/commands.py        19     10    47%   19-20, 25-34
+app/extensions.py       2      0   100%
+app/models.py          14      1    93%   30
+app/routes.py          97     10    90%   18, 32, 55-57, 137, 148, 152-154
+app/views.py            8      0   100%
+-------------------------------------------------
+TOTAL                 163     21    87%
+
+11 passed in 0.38s

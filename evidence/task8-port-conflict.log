@@ -1,0 +1,4 @@
+9f2ae6a607edf5299ded2ddd8f6fbeefe3346c8b64b68478ce64e4373a33555a
+docker: Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint inventory-blue (4006d0fac54f36b4eff67923ee9f003c8304c3cf44a960aee4d9046d59bb7a5b): failed to bind host port 127.0.0.1:8000/tcp: address already in use
+
+Run 'docker run --help' for more information
