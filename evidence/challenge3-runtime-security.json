@@ -1,0 +1,22 @@
+{
+  "user": "appuser",
+  "read_only": true,
+  "tmpfs": {
+    "/tmp": "rw,noexec,nosuid,size=64m"
+  },
+  "capabilities_dropped": [
+    "ALL"
+  ],
+  "security_options": [
+    "no-new-privileges:true"
+  ],
+  "health": "healthy",
+  "mounts": [
+    {
+      "type": "volume",
+      "name": "inventory-data",
+      "destination": "/app/instance",
+      "writable": true
+    }
+  ]
+}

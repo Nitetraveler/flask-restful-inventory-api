@@ -1,0 +1,3 @@
+PASS: Application filesystem protected
+PASS: Writable tmpfs
+PASS: Writable persistent volume

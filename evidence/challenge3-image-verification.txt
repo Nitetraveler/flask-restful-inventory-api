@@ -1,0 +1,4 @@
+No broken requirements found.
+PASS: Non-root runtime
+PASS: Builder artifacts excluded
+PASS: Runtime dependencies valid

@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE                          COMMAND                  CREATED         STATUS                   PORTS                      NAMES
+5d12fb5da4b1   inventory-api:1.1.0-hardened   "/app/docker-entrypo…"   7 seconds ago   Up 6 seconds (healthy)   127.0.0.1:8080->8000/tcp   inventory

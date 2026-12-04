@@ -1,4 +1,17 @@
-FROM python:3.12-slim
+# syntax=docker/dockerfile:1
+
+FROM python:3.12-slim AS builder
+
+ENV PIP_NO_CACHE_DIR=1
+
+WORKDIR /build
+
+COPY requirements.txt .
+
+RUN pip wheel -r requirements.txt -w /wheels
+
+
+FROM python:3.12-slim AS runtime
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -11,10 +24,15 @@ WORKDIR /app
 RUN useradd --create-home --uid 1000 --shell /usr/sbin/nologin appuser
 
 COPY requirements.txt .
-RUN pip install -r requirements.txt
 
-COPY . .
-RUN mkdir -p /app/instance && chown -R appuser:appuser /app/instance
+RUN --mount=type=bind,from=builder,source=/wheels,target=/wheels,ro \
+    pip install --no-index --find-links=/wheels -r requirements.txt
+
+COPY app/ ./app/
+COPY config.py wsgi.py gunicorn.conf.py docker-entrypoint.sh ./
+
+RUN mkdir -p /app/instance && \
+    chown appuser:appuser /app/instance
 
 USER appuser
 
